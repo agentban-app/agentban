@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/logo.png" width="88" alt="Agentban logo" />
+  <img src="https://agentban.app/icon-512.png" width="88" alt="Agentban logo" />
 </p>
 
 <h1 align="center">Agentban</h1>
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/board.webp" alt="Agentban board with people and agents" width="900" />
+  <img src="https://agentban.app/quadro.webp" alt="Agentban board with people and agents" width="900" />
 </p>
 
 ---
