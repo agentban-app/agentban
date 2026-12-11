@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="https://agentban.app/quadro.webp" alt="Agentban board with people and agents" width="900" />
+  <img src="https://agentban.app/quadro-en.webp" alt="Agentban board with people and agents" width="900" />
 </p>
 
 ---
@@ -88,7 +88,7 @@ Every tool carries MCP annotations (`readOnlyHint`, `destructiveHint`), so clien
 
 ## Also in the app
 
-<img src="docs/images/mobile.webp" alt="Agentban on mobile" width="220" align="right" />
+<img src="https://agentban.app/celular-en.webp" alt="Agentban on mobile" width="220" align="right" />
 
 - Import from **Trello, Todoist, Asana, Notion, ClickUp, monday or a spreadsheet** in one minute
 - **Voice to card**: say it, and the card is created with title, due date and project
