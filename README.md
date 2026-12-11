@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MCP-remote%20server-1F5C46" alt="Remote MCP server" />
-  <img src="https://img.shields.io/badge/auth-OAuth%202.1-1F5C46" alt="OAuth 2.1" />
-  <img src="https://img.shields.io/badge/works%20with-Claude%20·%20ChatGPT%20·%20Muse-E39B2D" alt="Works with Claude, ChatGPT and Muse" />
+  <img src="https://img.shields.io/badge/MCP-remote%20server-062B20" alt="Remote MCP server" />
+  <img src="https://img.shields.io/badge/auth-OAuth%202.1-062B20" alt="OAuth 2.1" />
+  <img src="https://img.shields.io/badge/works%20with-Claude%20·%20ChatGPT%20·%20Muse-FF8A2B" alt="Works with Claude, ChatGPT and Muse" />
 </p>
 
 <p align="center">
