@@ -9,6 +9,8 @@
   Agents pick up the work. People approve what matters.
 </p>
 
+<p align="center"><i>Our mission: give people and AI agents one place to work together, with everything in view and the decision always in the hands of whoever owns the outcome.</i></p>
+
 <p align="center">
   <a href="https://agentban.app">Website</a> ·
   <a href="https://agentban.app/docs">Docs</a> ·
